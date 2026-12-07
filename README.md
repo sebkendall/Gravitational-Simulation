@@ -109,7 +109,23 @@ python3 -m pip install -r requirements.txt
 
 ## 5. Running the Project
 
-Run the scripts independently from the project directory using the terminal.
+### Running Order
+
+The project is organised into reusable Python modules and independent experiment scripts.
+
+The core modules (`Particle.py`, `physics.py`, `integrators.py`, `analysis.py` and `Simulation.py`) are imported automatically when required. They should not be run individually.
+
+To explore the project, the recommended running order is:
+
+1. `main.py` – compare numerical integration methods.
+2. `convergence_study.py` – investigate timestep convergence.
+3. `solar_system_run.py` – run the full nine-body Solar System simulation.
+4. `validation.py` – compare simulated positions against JPL reference data.
+5. `timestep_validation.py` – investigate timestep effects on accuracy and runtime.
+6. `body_comparison.py` – compare two-body and nine-body models.
+7. `velocity_check.py` – verify the initial velocity data.
+
+Each experiment can also be run independently from the project directory using the commands below.
 
 ### 5.1 Numerical Integration Comparison
 
