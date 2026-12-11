@@ -4,6 +4,9 @@
 
 This project investigates the accuracy of a numerical simulation of the Sun and its eight planets using Newtonian gravity.
 
+# IF YOU ARE VIEWING THIS FROM VS CODE HERE IS THE LINK TO THE PREVIEW ON GITHUB: 
+https://github.com/sebkendall/Gravitational-Simulation/blob/main/README.md
+
 **Research question:**
 
 > How accurately can a numerical simulation reproduce the motion of the Sun and its eight planets, and how does its accuracy change over time?
